@@ -399,6 +399,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0547-number-of-provinces) |
 ## Matrix
 |  |
 | ------- |
@@ -513,6 +514,7 @@
 | [0515-find-largest-value-in-each-tree-row](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0606-construct-string-from-binary-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0606-construct-string-from-binary-tree) |
 | [0623-add-one-row-to-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0623-add-one-row-to-tree) |
 | [0814-binary-tree-pruning](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0814-binary-tree-pruning) |
@@ -560,6 +562,7 @@
 | [0226-invert-binary-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0547-number-of-provinces](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0623-add-one-row-to-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -643,4 +646,8 @@
 |  |
 | ------- |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/sks936266-ai/leetcode-solutions/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
