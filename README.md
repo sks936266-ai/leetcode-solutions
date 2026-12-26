@@ -400,6 +400,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 ## Matrix
 |  |
 | ------- |
@@ -519,6 +520,7 @@
 | [0547-number-of-provinces](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0606-construct-string-from-binary-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0606-construct-string-from-binary-tree) |
 | [0623-add-one-row-to-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0623-add-one-row-to-tree) |
+| [0785-is-graph-bipartite](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0814-binary-tree-pruning](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0814-binary-tree-pruning) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0938-range-sum-of-bst](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0938-range-sum-of-bst) |
@@ -568,6 +570,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0547-number-of-provinces](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0623-add-one-row-to-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0623-add-one-row-to-tree) |
+| [0785-is-graph-bipartite](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## Binary Search Tree
@@ -656,6 +659,7 @@
 | [0207-course-schedule](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 ## Topological Sort
 |  |
 | ------- |
@@ -665,4 +669,12 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0207-course-schedule) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/sks936266-ai/leetcode-solutions/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
