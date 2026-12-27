@@ -173,6 +173,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/sks936266-ai/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1](https://github.com/sks936266-ai/leetcode-solutions/tree/master/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1) |
 | [2939-maximum-xor-product](https://github.com/sks936266-ai/leetcode-solutions/tree/master/2939-maximum-xor-product) |
+| [3894-traffic-signal-color](https://github.com/sks936266-ai/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -318,6 +319,7 @@
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/sks936266-ai/leetcode-solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2109-adding-spaces-to-a-string](https://github.com/sks936266-ai/leetcode-solutions/tree/master/2109-adding-spaces-to-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/sks936266-ai/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/sks936266-ai/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -360,6 +362,7 @@
 | [2109-adding-spaces-to-a-string](https://github.com/sks936266-ai/leetcode-solutions/tree/master/2109-adding-spaces-to-a-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sks936266-ai/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/sks936266-ai/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/sks936266-ai/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
